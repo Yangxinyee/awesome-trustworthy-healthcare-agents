@@ -1,0 +1,55 @@
+cff-version: 1.2.0
+message: "If you use this list or its data, you can cite the survey its coding comes from (preferred-citation)."
+title: "Awesome Trustworthy Healthcare AI Agents"
+type: dataset
+abstract: >-
+  A curated, evidence-coded list of trustworthy healthcare AI agent research: 226 studies
+  tagged by agent part, trust dimension, direct or indirect evidence, evidence level,
+  data type, and IoMT fault tests. Coding from the SAFE-T survey.
+authors:
+  - family-names: "Yang"
+    given-names: "Xinye"
+license: CC-BY-4.0
+repository-code: "https://github.com/Yangxinyee/awesome-trustworthy-healthcare-agents"
+keywords:
+  - healthcare AI agents
+  - trustworthy AI
+  - Internet of Medical Things
+  - LLM agents
+  - evidence map
+  - SAFE-T
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.22653393"
+    description: "Zenodo supplement of the SAFE-T survey (full coding audit trail)"
+preferred-citation:
+  type: article
+  title: "SAFE-T: A Survey and Framework for Trustworthy Healthcare AI Agents in the Internet of Medical Things"
+  authors:
+    - family-names: "Yang"
+      given-names: "Xinye"
+    - family-names: "Shen"
+      given-names: "Yitong"
+    - family-names: "Wen"
+      given-names: "Yizhu"
+    - family-names: "Zhang"
+      given-names: "Jingzhe"
+    - family-names: "Zhang"
+      given-names: "Yumeng"
+    - family-names: "Wang"
+      given-names: "Yiting"
+    - family-names: "Zhu"
+      given-names: "Zhuangdi"
+    - family-names: "Guo"
+      given-names: "Hanqing"
+    - family-names: "Ren"
+      given-names: "Yili"
+    - family-names: "Jiao"
+      given-names: "Zhicheng"
+    - family-names: "Wang"
+      given-names: "Xuyu"
+    - family-names: "Mao"
+      given-names: "Shiwen"
+  journal: "IEEE Internet of Things Journal"
+  year: 2026
+  doi: "10.1109/JIOT.2026.3756010"

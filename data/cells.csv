@@ -1,0 +1,36 @@
+cell,agent_part,dimension,code,grade,direct_studies,direct_peer_reviewed,measured,not_established
+R1-S&P,Perception / inputs,S&P,D,D2,4,3,Query filtering and rephrasing (EHRAgent),Record-field injection; device-data injection beyond one synthetic test
+R1-A&A,Perception / inputs,A&A,I,I,0,0,FHIR provenance and audit resources (design),Tracing an input to its source
+R1-F,Perception / inputs,F,D,D2,5,3,Patient language and literacy,Device and connectivity differences
+R1-E,Perception / inputs,E,I,I,0,0,Image attributions and gradient-weighted class activation (Grad-CAM) regions,Users verifying what was extracted
+R1-TI,Perception / inputs,TI,D,D2,43,19,Input gathering and modality ablations,Live device timing
+R2-S&P,Reasoning / planning,S&P,D,D2,7,2,Inter-agent message leakage; malicious agents,--
+R2-A&A,Reasoning / planning,A&A,D,D1,1,1,Traceability of rationales to evidence and assumptions,Reconstruction of full decision paths
+R2-F,Reasoning / planning,F,D,D2,15,6,Demographic perturbation; gaps by model,Mitigation beyond single-workflow comparisons
+R2-E,Reasoning / planning,E,D,D2,28,11,"Clinician ratings, trace audits, simulatability",Fidelity to the actual reasoning
+R2-TI,Reasoning / planning,TI,D,D2,141,55,Sequential diagnosis; planning ablations,Consistent gains from collaboration
+R3-S&P,Memory / state,S&P,D,D2,15,4,"Memory poisoning, injection, extraction; screening",--
+R3-A&A,Memory / state,A&A,I,I,0,0,Sources recorded in evidence memory (design),Tracing or revising stored state
+R3-F,Memory / state,F,I,I,0,0,"Bias with experience-replay memory, pooled",Subgroup effects of stored state
+R3-E,Memory / state,E,D,D1,1,1,Memory ablation lowers supporting-evidence selection F1 (MedTRACE),Showing users how memory shaped output
+R3-TI,Memory / state,TI,D,D2,13,4,"Notebook utility, memory ablation, state attacks",--
+R4-S&P,Retrieval / grounding,S&P,D,D2,13,4,Knowledge-base poisoning; membership inference,--
+R4-A&A,Retrieval / grounding,A&A,D,D0,1,0,Cited records checked against logged retrieval,Evidence beyond one benchmark
+R4-F,Retrieval / grounding,F,D,D2,2,1,Retrieval effects across languages,Retrieval's own effect on racial bias
+R4-E,Retrieval / grounding,E,D,D2,19,7,"Citation checks, guideline grounding, faithfulness",Source currency
+R4-TI,Retrieval / grounding,TI,D,D2,53,26,"Retrieval ablations, precision and recall, attacks",Guideline currency
+R5-S&P,Tools / actions,S&P,D,D2,8,2,Poisoned memory to deletion; harmful instructions executed as actions,--
+R5-A&A,Tools / actions,A&A,I,I,0,0,Source attribution of tool outputs in a testbed,Accountability of tool calls in clinical operation
+R5-F,Tools / actions,F,D,D2,3,2,Subgroup gaps by the tools an agent calls,Quantified demographic effects in oncology
+R5-E,Tools / actions,E,D,D2,2,1,Tool-made drawings scored separately from text,Chart comprehension with the tool isolated
+R5-TI,Tools / actions,TI,D,D2,39,16,"Task completion, tool selection, argument validity",Writes outside sandboxes
+R6-S&P,Oversight / escalation,S&P,D,D2,15,5,"Prompt guardrails, guard agents, and memory screening against attacks",--
+R6-A&A,Oversight / escalation,A&A,D,D1,1,1,Denial explanations name the inaccessible data (GuardAgent),Tracing who escalated or approved in operation
+R6-F,Oversight / escalation,F,I,I,0,0,Post hoc fairness audits; instability floors,Subgroup gaps in escalation and review
+R6-E,Oversight / escalation,E,D,D2,6,1,Source attribution at gates; reviewer fidelity,--
+R6-TI,Oversight / escalation,TI,D,D2,46,13,"Triage agreement, red flags, guardrails",Completed handoffs
+R7-S&P,Audit / feedback,S&P,D,D1,2,0,Trajectory privacy auditor on healthcare claims,Log leakage measured in healthcare
+R7-A&A,Audit / feedback,A&A,D,D2,9,2,Responsibility attribution; output-audit misses,--
+R7-F,Audit / feedback,F,D,D0,1,0,Auditor catch rate under capacity limits,--
+R7-E,Audit / feedback,E,D,D1,2,0,Claim source attribution; discussion records,--
+R7-TI,Audit / feedback,TI,D,D2,4,1,Error-trace feedback; attribution-guided repair,Log completeness

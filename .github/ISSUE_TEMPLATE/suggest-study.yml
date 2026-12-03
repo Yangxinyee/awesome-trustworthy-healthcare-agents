@@ -1,0 +1,30 @@
+name: Suggest a study
+description: Propose a healthcare AI agent study for the evidence map
+title: "[study] "
+labels: [new-study]
+body:
+  - type: input
+    id: link
+    attributes:
+      label: Paper link (DOI, arXiv, or publisher page)
+    validations:
+      required: true
+  - type: dropdown
+    id: own
+    attributes:
+      label: Are you an author of this study?
+      options: ["No", "Yes"]
+    validations:
+      required: true
+  - type: textarea
+    id: cells
+    attributes:
+      label: Which agent part and dimension does it test directly?
+      description: "For example R3-S&P (memory poisoning) or R6-F (fairness of escalation). See docs/codebook.md. Name the table or section that reports the endpoint."
+    validations:
+      required: true
+  - type: textarea
+    id: fields
+    attributes:
+      label: Evidence setting, data, fault tests (optional)
+      description: "EML 1-5, data setting G/D/C, any IoMT fault families (MD, CT, SS, RP, OI, BP, AL)."
